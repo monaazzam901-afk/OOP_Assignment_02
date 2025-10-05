@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP_Assignment_Lib", "OOP_Assignment_Lib\OOP_Assignment_Lib.csproj", "{2F88DF69-EFDA-47FA-8060-C887336DC1DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP_Assignment_App", "OOP_Assignment_App\OOP_Assignment_App.csproj", "{C7BD388B-EC8C-4429-851E-22EA19F44B4E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F88DF69-EFDA-47FA-8060-C887336DC1DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F88DF69-EFDA-47FA-8060-C887336DC1DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F88DF69-EFDA-47FA-8060-C887336DC1DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F88DF69-EFDA-47FA-8060-C887336DC1DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7BD388B-EC8C-4429-851E-22EA19F44B4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7BD388B-EC8C-4429-851E-22EA19F44B4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7BD388B-EC8C-4429-851E-22EA19F44B4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7BD388B-EC8C-4429-851E-22EA19F44B4E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {51DC0A64-BB23-44EE-8269-821B5118237C}
+	EndGlobalSection
+EndGlobal
